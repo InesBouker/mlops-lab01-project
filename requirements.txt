@@ -1,2 +1,4 @@
 dvc[gdrive]>=3,<4
 pandas
+pyopenssl>=24.2.1
+cryptography>=42,<44
